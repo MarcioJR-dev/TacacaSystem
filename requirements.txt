@@ -1,0 +1,4 @@
+﻿customtkinter==5.2.2
+tkcalendar==1.6.1
+pyinstaller==6.19.0
+Pillow==11.3.0
